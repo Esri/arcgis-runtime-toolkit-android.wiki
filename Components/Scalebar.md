@@ -49,13 +49,14 @@ the MapView. This causes default settings to be used. Optionally, setter methods
 comfortably within the MapView).
 
 For example in Java:
-```
+```java
 mScalebar = new Scalebar(mMapView.getContext());
 mScalebar.setAlignment(Scalebar.Alignment.CENTER); // optionally override default settings
 mScalebar.addToMapView(mMapView);
 ```
+
 and the same thing in Kotlin:
-```
+```kotlin
 val scaleBar = Scalebar(this)
 with (scaleBar) {
     alignment = Scalebar.Alignment.CENTER
@@ -73,7 +74,8 @@ control over the size of the scalebar.
 
 Here's example XML code that puts a scalebar on top of the top-left corner of the MapView and overrides the default
 values of `fillColor`, `alternateFillColor` and `lineColor`:
-```
+
+```xml
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
              android:layout_width="match_parent"
              android:layout_height="match_parent"
@@ -100,12 +102,13 @@ values of `fillColor`, `alternateFillColor` and `lineColor`:
 ```
 
 Here's example Java code to bind the `Scalebar` to the MapView:
-```
+
+```java
 mScalebar = (Scalebar) findViewById(R.id.scalebar);
 mScalebar.bindTo(mMapView);
 ```
+
 and the same thing in Kotlin:
-```
-//HOW TO FIND THE Scalebar IN KOTLIN???
+```kotlin
 scalebar.bindTo(mapView)
 ```
