@@ -5,6 +5,7 @@ Welcome to the arcgis-runtime-toolkit-android wiki!
 ## Process
 **Coming Soon**
 - Developer instructions
+- Contributor code style
 - Branches
 - Version and tags
 
