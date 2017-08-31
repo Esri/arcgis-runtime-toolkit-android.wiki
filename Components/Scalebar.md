@@ -76,29 +76,40 @@ Here's example XML code that puts a scalebar on top of the top-left corner of th
 values of `fillColor`, `alternateFillColor` and `lineColor`:
 
 ```xml
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-             android:layout_width="match_parent"
-             android:layout_height="match_parent"
-             android:id="@+id/map_layout"
-             android:background="@drawable/ic_launcher">
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.esri.arcgisruntime.demo.weatherapp.MainActivity">
 
+    <!-- MapView -->
     <com.esri.arcgisruntime.mapping.view.MapView
-            xmlns:android="http://schemas.android.com/apk/res/android"
-            android:id="@+id/mapview"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent">
+        android:id="@+id/mapView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
     </com.esri.arcgisruntime.mapping.view.MapView>
 
+
     <com.esri.arcgisruntime.toolkit.scalebar.Scalebar
-            android:id="@+id/scalebar"
-            android:layout_width="200dp"
-            android:layout_height="30dp"
-            android:layout_margin="5dp"
-            scalebar.fillColor="@android:color/holo_orange_dark"
-            scalebar.alternateFillColor="@android:color/holo_orange_light"
-            scalebar.lineColor="#FFC0C0C0"
-    />
-</FrameLayout>
+        android:id="@+id/scaleBar"
+        scalebar.alternateFillColor="@android:color/holo_orange_light"
+        scalebar.fillColor="@android:color/holo_orange_dark"
+        scalebar.lineColor="#FFC0C0C0"
+        android:layout_width="200dp"
+        android:layout_height="30dp"
+        android:layout_marginBottom="30dp"
+        android:layout_marginLeft="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+</android.support.constraint.ConstraintLayout>
 ```
 
 Here's example Java code to bind the `Scalebar` to the MapView:
