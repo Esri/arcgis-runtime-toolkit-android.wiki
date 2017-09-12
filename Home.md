@@ -11,3 +11,7 @@ Welcome to the arcgis-runtime-toolkit-android wiki!
 
 ## Components
 - [Scalebar](Scalebar)
+
+## Tests
+- [Toolkit Test App](toolkit-test-app)
+- [Scalebar tests](scalebar-test)
