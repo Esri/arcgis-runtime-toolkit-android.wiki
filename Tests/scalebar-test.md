@@ -16,7 +16,7 @@ Part of the screen is devoted to information display. In portrait orientation it
 
 Here's how the default display looks in portrait orientation:
 
-SCREENSHOT1
+![ScalebarTestPortrait](https://github.com/ArcGIS/arcgis-runtime-toolkit-android.wiki/Images/ScalebarTestPortrait.png)
 
 and in landscape orientation:
 
