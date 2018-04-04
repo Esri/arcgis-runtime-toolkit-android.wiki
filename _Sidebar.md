@@ -2,6 +2,7 @@
 * [[Home]]
 
 ### Process
+* [[Setup Instructions | setup-instructions]]
 
 ### Components
 * [[Compass | Compass]]
