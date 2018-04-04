@@ -10,8 +10,10 @@ Welcome to the arcgis-runtime-toolkit-android wiki!
 - Version and tags
 
 ## Components
+- [Compass](Compass)
 - [Scalebar](Scalebar)
 
 ## Tests
 - [Toolkit Test App](toolkit-test-app)
-- [Scalebar tests](scalebar-test)
+- [Compass Test](compass-test)
+- [Scalebar Test](scalebar-test)
