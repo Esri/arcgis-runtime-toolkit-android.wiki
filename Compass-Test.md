@@ -17,11 +17,11 @@ The layout selection buttons are displayed at the bottom of the screen in portra
 
 Part of the screen is devoted to information display. In portrait orientation it is a strip at the top of the screen, above the GeoView. In landscape orientation it is an area at the left-hand side of the screen. The information consists of a simple message describing which layout is currently displayed and, in CUSTOM2 layout only, the Compass itself.
 
-Here's how the default display looks in portrait orientation:
+Here's how the default display looks in portrait orientation when using a MapView:
 
 ![CompassTestPortrait](Images/CompassTestPortrait.png)
 
-and in landscape orientation:
+and in landscape orientation when using a SceneView:
 
 ![CompassTestLandscape](Images/CompassTestLandscape.png)
 
