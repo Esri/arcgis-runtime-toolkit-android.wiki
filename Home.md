@@ -3,6 +3,8 @@ Welcome to the arcgis-runtime-toolkit-android wiki!
 
 
 ## Process
+- [Setup Instructions](setup-instructions)
+
 **Coming Soon**
 - Developer instructions
 - Contributor code style
