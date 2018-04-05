@@ -11,7 +11,7 @@ To use the ArcGIS Runtime Toolkit for Android, first you need an app that uses t
 
 To download the Toolkit, you should fork the repo and then create a local copy, or clone, of it:
 
-1. To fork this Github repo, [click here and follow the instructions](https://github.com/Esri/arcgis-runtime-samples-android/fork).
+1. To fork this Github repo, [click here and follow the instructions](https://github.com/ArcGIS/arcgis-runtime-toolkit-android/fork).
 2. There are various ways to clone the fork you've created, but here's how it can be done using command line git:
 ```
 cd /<YOUR-DEVELOPMENT-FOLDER>
