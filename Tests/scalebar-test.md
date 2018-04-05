@@ -1,7 +1,7 @@
-# Scalebar Test
+# ScalebarTestActivity
 
 ## Introduction
-This is a test activity for the `Scalebar` toolkit component. It displays a `MapView` and allows a `Scalebar` for that `MapView` to be displayed using a number of different layouts. It also offers a set of menu options to change the attributes of the Scalebar and modify the `MapView`.
+ScalebarTestActivity is a test activity for the `Scalebar` toolkit component. It displays a `MapView` and allows a `Scalebar` for that `MapView` to be displayed using a number of different layouts. It also offers a set of menu options to change the attributes of the Scalebar and modify the `MapView`.
 
 ## Layout Selection
 The app displays 3 buttons that allow different layouts to be selected. Different sets of layouts are used in portrait and landscape orientations, so 6 different layouts are available. The default is termed the Regular Layout.
