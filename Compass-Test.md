@@ -1,7 +1,7 @@
-# Compass Test
+# CompassTestActivity
 
 ## Introduction
-This is a test activity for the `Compass` toolkit component. It displays a GeoView and allows a Compass for that GeoView to be displayed using a number of different layouts. It also offers a set of menu options to change the attributes of the Compass and modify the GeoView.
+CompassTestActivity is a test activity for the `Compass` toolkit component. It displays a GeoView and allows a Compass for that GeoView to be displayed using a number of different layouts. It also offers a set of menu options to change the attributes of the Compass and modify the GeoView.
 
 ## Select MapView or SceneView
 On startup the app displays a dialog asking the user to select MapView or SceneView, allowing both types of GeoView to be tested.
