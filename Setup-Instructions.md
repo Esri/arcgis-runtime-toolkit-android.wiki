@@ -19,6 +19,26 @@ git clone https://github.com/YOUR-USERNAME/arcgis-runtime-toolkit-android.git
 ```
 For more information about forking and cloning GitHub repos, see [GitHub Help](https://help.github.com/articles/fork-a-repo/)
 
-## Add toolkit components to your app
+## Build the toolkit
 
-TODO
+You'll need to build the toolkit before you can add it to your apps:
+
+1. Run Android Studio
+2. Select **Open an existing Android Studio project** from the Welcome to Android Studio dialog.
+3. Navigate to the `arcgis-runtime-toolkit-android` folder what was created when you cloned the repo above, and click **Open**.
+4. Pull down the **Build** menu and select **Rebuild Project**. This builds the aar file that you'll add to your project below.
+5. If you wish you can run the `toolkit-test-app` to see toolkit components in action. This app displays a list of activities that are used to test the toolkit components. To test a component, just select the corresponding test activity from the list that's displayed. See [CompassTestActivity](https://github.com/ArcGIS/arcgis-runtime-toolkit-android/wiki/Compass-Test) and [ScalebarTestActivity](https://github.com/ArcGIS/arcgis-runtime-toolkit-android/wiki/scalebar-test) for more information.
+
+## Add toolkit components to an app
+
+To add the toolkit to an app:
+
+1. Open the app in Android Studio.
+2. Pull down the **File** menu and select **Project Structure...**.
+3. Click on your app module and then the **Dependencies** tab.
+4. Click the **+** button and select **Jar Dependency**.
+5. Navigate to the aar file that was created when you built the toolkit above, and click **Open**. The path to the aar file is:
+```
+arcgis-runtime-toolkit-android/arcgis-android-toolkit/build/outputs/aar/arcgis-android-toolkit-debug.aar
+```
+6. You can now add toolkit components to the app. See [Compass](https://github.com/ArcGIS/arcgis-runtime-toolkit-android/wiki/Compass) and [Scalebar](https://github.com/ArcGIS/arcgis-runtime-toolkit-android/wiki/Scalebar) for more information.
