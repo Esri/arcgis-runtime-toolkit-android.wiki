@@ -17,7 +17,7 @@ and the same thing in Kotlin:
 ```kotlin
 val compass = Compass(this)
 with (compass) {
-    autoHide = false
+    isAutoHide = false
     addToGeoView(geoView)
 }
 ```
@@ -50,14 +50,15 @@ values of `autoHide`, `height` and `width`:
     </com.esri.arcgisruntime.mapping.view.MapView>
 
     <com.esri.arcgisruntime.toolkit.compass.Compass
-        android:id="@+id/compass"
-        compass.autoHide="false"
-        compass.height="60"
-        compass.width="60"
-        android:layout_width="60dp"
-        android:layout_height="60dp"
-        android:layout_margin="10dp"
-        app:layout_constraintStart_toStartOf="parent" />
+            android:id="@+id/compass"
+            compass.autoHide="false"
+            compass.height="60"
+            compass.width="60"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:layout_margin="10dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
 
 </android.support.constraint.ConstraintLayout>
 ```
