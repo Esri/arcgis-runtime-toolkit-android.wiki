@@ -95,19 +95,16 @@ values of `fillColor`, `alternateFillColor` and `lineColor`:
         app:layout_constraintTop_toTopOf="parent">
     </com.esri.arcgisruntime.mapping.view.MapView>
 
-
     <com.esri.arcgisruntime.toolkit.scalebar.Scalebar
-        android:id="@+id/scaleBar"
-        scalebar.alternateFillColor="@android:color/holo_orange_light"
-        scalebar.fillColor="@android:color/holo_orange_dark"
-        scalebar.lineColor="#FFC0C0C0"
-        android:layout_width="200dp"
-        android:layout_height="30dp"
-        android:layout_marginBottom="30dp"
-        android:layout_marginLeft="10dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
-
+            android:id="@+id/scaleBar"
+            scalebar.alternateFillColor="@android:color/holo_orange_light"
+            scalebar.fillColor="@android:color/holo_orange_dark"
+            scalebar.lineColor="#FFC0C0C0"
+            android:layout_width="200dp"
+            android:layout_height="30dp"
+            android:layout_margin="10dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintLeft_toLeftOf="parent" />
 
 </android.support.constraint.ConstraintLayout>
 ```
@@ -121,5 +118,5 @@ mScalebar.bindTo(mMapView);
 
 and the same thing in Kotlin:
 ```kotlin
-scalebar.bindTo(mapView)
+scaleBar.bindTo(mapView)
 ```
