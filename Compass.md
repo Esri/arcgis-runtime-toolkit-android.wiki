@@ -63,7 +63,7 @@ values of `autoHide`, `height` and `width`:
 </android.support.constraint.ConstraintLayout>
 ```
 
-Here's example Kotlincode to bind the `Compass` to the GeoView:
+Here's example Kotlin code to bind the `Compass` to the GeoView:
 
 ```kotlin
 compass.bindTo(geoView)
