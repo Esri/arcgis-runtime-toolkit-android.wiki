@@ -48,20 +48,20 @@ the MapView. This causes default settings to be used. Optionally, setter methods
 (bottom-left, bottom-right or bottom-centered) and no control over the size (it is sized automatically to fit
 comfortably within the MapView).
 
-For example in Java:
-```java
-mScalebar = new Scalebar(mMapView.getContext());
-mScalebar.setAlignment(Scalebar.Alignment.CENTER); // optionally override default settings
-mScalebar.addToMapView(mMapView);
-```
-
-and the same thing in Kotlin:
+For example in Kotlin:
 ```kotlin
 val scaleBar = Scalebar(this)
 with (scaleBar) {
     alignment = Scalebar.Alignment.CENTER
     addToMapView(mapView)
 }
+```
+
+and the same thing in Java:
+```java
+mScalebar = new Scalebar(mMapView.getContext());
+mScalebar.setAlignment(Scalebar.Alignment.CENTER); // optionally override default settings
+mScalebar.addToMapView(mMapView);
 ```
 
 ## Workflow 2
@@ -109,14 +109,14 @@ values of `fillColor`, `alternateFillColor` and `lineColor`:
 </android.support.constraint.ConstraintLayout>
 ```
 
-Here's example Java code to bind the `Scalebar` to the MapView:
+Here's example Kotlin code to bind the `Scalebar` to the MapView:
 
-```java
-mScalebar = (Scalebar) findViewById(R.id.scalebar);
-mScalebar.bindTo(mMapView);
+```kotlin
+scaleBar.bindTo(mapView)
 ```
 
 and the same thing in Kotlin:
-```kotlin
-scaleBar.bindTo(mapView)
+```java
+mScalebar = (Scalebar) findViewById(R.id.scalebar);
+mScalebar.bindTo(mMapView);
 ```
