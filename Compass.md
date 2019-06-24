@@ -6,20 +6,20 @@ A compass shows the current orientation of a map or scene by displaying a compas
 
 The simplest workflow is to instantiate a `Compass` and call `Compass.addToGeoView(GeoView)` to display it within the GeoView. Optionally, setter methods may be called to override some of the default settings. This workflow gives the app no control over the position of the compass - it's always placed at the top-right corner of the GeoView.
 
-For example in Java:
-```java
-mCompass = new Compass(mGeoView.getContext());
-mCompass.setAutoHide(false); // optionally override default settings
-mCompass.addToGeoView(mGeoView);
-```
-
-and the same thing in Kotlin:
+For example in Kotlin:
 ```kotlin
 val compass = Compass(this)
 with (compass) {
     isAutoHide = false
     addToGeoView(geoView)
 }
+```
+
+and the same thing in Java:
+```java
+mCompass = new Compass(mGeoView.getContext());
+mCompass.setAutoHide(false); // optionally override default settings
+mCompass.addToGeoView(mGeoView);
 ```
 
 ## Workflow 2
@@ -63,14 +63,14 @@ values of `autoHide`, `height` and `width`:
 </android.support.constraint.ConstraintLayout>
 ```
 
-Here's example Java code to bind the `Compass` to the GeoView:
+Here's example Kotlincode to bind the `Compass` to the GeoView:
 
+```kotlin
+compass.bindTo(geoView)
+```
+
+and the same thing in Java:
 ```java
 mCompass = (Compass) findViewById(R.id.compass);
 mCompass.bindTo(mGeoView);
-```
-
-and the same thing in Kotlin:
-```kotlin
-compass.bindTo(geoView)
 ```
