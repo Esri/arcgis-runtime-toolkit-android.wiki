@@ -39,6 +39,6 @@ To add the toolkit to an app:
 4. Click the **+** button and select **Jar Dependency**.
 5. Navigate to the aar file that was created when you built the toolkit above, and click **Open**. The path to the aar file is:
 ```
-arcgis-runtime-toolkit-android/arcgis-android-toolkit/build/outputs/aar/arcgis-android-toolkit-debug.aar
+arcgis-runtime-toolkit-android/arcgis-android-toolkit/build/outputs/aar/arcgis-android-toolkit.aar
 ```
 6. You can now add toolkit components to the app. See [Compass](https://github.com/ArcGIS/arcgis-runtime-toolkit-android/wiki/Compass) and [Scalebar](https://github.com/ArcGIS/arcgis-runtime-toolkit-android/wiki/Scalebar) for more information.
