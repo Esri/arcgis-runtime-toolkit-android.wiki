@@ -115,7 +115,7 @@ Here's example Kotlin code to bind the `Scalebar` to the MapView:
 scaleBar.bindTo(mapView)
 ```
 
-and the same thing in Kotlin:
+and the same thing in Java:
 ```java
 mScalebar = (Scalebar) findViewById(R.id.scalebar);
 mScalebar.bindTo(mMapView);
