@@ -50,7 +50,7 @@ comfortably within the MapView).
 
 For example in Kotlin:
 ```kotlin
-val scaleBar = Scalebar(this)
+val scaleBar = Scalebar(mapView.context)
 with (scaleBar) {
     alignment = Scalebar.Alignment.CENTER
     addToMapView(mapView)
@@ -73,7 +73,7 @@ top of any part of the MapView, or placed somewhere outside the bounds of the Ma
 control over the size of the scalebar.
 
 Here's example XML code that puts a scalebar on top of the top-left corner of the MapView and overrides the default
-values of `fillColor`, `alternateFillColor` and `lineColor`:
+values of `fillColor`, `lineColor`, `style`, `textColor`, `textShadowColor` and `unitSystem` :
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -81,8 +81,7 @@ values of `fillColor`, `alternateFillColor` and `lineColor`:
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    tools:context="com.esri.arcgisruntime.demo.weatherapp.MainActivity">
+    android:layout_height="match_parent">
 
     <!-- MapView -->
     <com.esri.arcgisruntime.mapping.view.MapView
@@ -96,15 +95,18 @@ values of `fillColor`, `alternateFillColor` and `lineColor`:
     </com.esri.arcgisruntime.mapping.view.MapView>
 
     <com.esri.arcgisruntime.toolkit.scalebar.Scalebar
-            android:id="@+id/scaleBar"
-            scalebar.alternateFillColor="@android:color/holo_orange_light"
-            scalebar.fillColor="@android:color/holo_orange_dark"
-            scalebar.lineColor="#FFC0C0C0"
-            android:layout_width="200dp"
-            android:layout_height="30dp"
-            android:layout_margin="10dp"
-            app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintLeft_toLeftOf="parent" />
+        android:id="@+id/scalebar"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_margin="5dp"
+        app:fillColor="@android:color/holo_orange_light"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lineColor="@android:color/holo_blue_bright"
+        app:style="dualUnitLine"
+        app:textColor="@android:color/black"
+        app:textShadowColor="@android:color/white"
+        app:unitSystem="imperial" />
 
 </android.support.constraint.ConstraintLayout>
 ```
