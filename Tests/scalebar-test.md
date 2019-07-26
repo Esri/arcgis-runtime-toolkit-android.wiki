@@ -17,17 +17,17 @@ Part of the screen is devoted to information display. In portrait orientation it
 
 Here's how the default display looks in portrait orientation:
 
-![ScalebarTestPortrait](Images/ScalebarTestPortrait.png)
+![ScalebarTestPortrait](../Images/ScalebarTestPortrait.png)
 
 and in landscape orientation:
 
-![ScalebarTestLandscape](Images/ScalebarTestLandscape.png)
+![ScalebarTestLandscape](../Images/ScalebarTestLandscape.png)
 
 ## Changing Scalebar Attributes
 
 To change the attributes of the current Scalebar, click on the Action Bar overflow to see a menu of options:
 
-![ScalebarTestMenuOptions](Images/ScalebarTestMenuOptions.png)
+![ScalebarTestMenuOptions](../Images/ScalebarTestMenuOptions.png)
 
 The top 12 options correspond with the Scalebar setter methods. They each invoke a dialog asking the user to specify an attribute value to be set.
 
@@ -39,4 +39,4 @@ The next 2 options in the Action Bar overflow menu are "Add insets" and "Remove 
 
 The last option in the Action Bar overflow menu is "Change basemap". This offers a choice of 5 basemaps as follows, each with a different spatial reference, so they can be used to show the Scalebar can handle different projections:
 
-![ScalebarTestSelectBasemap](Images/ScalebarTestSelectBasemap.png)
+![ScalebarTestSelectBasemap](../Images/ScalebarTestSelectBasemap.png)
