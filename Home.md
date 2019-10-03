@@ -12,6 +12,7 @@ Welcome to the arcgis-runtime-toolkit-android wiki!
 - Version and tags
 
 ## Components
+- [ArcGISArView](ArcGISArView)
 - [Compass](Compass)
 - [Scalebar](Scalebar)
 
