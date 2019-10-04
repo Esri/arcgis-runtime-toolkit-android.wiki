@@ -7,6 +7,7 @@
 ### Components
 * [[Compass | Compass]]
 * [[Scalebar | Scalebar]]
+* [[ArcGISARView | ArcGISARView]]
 
 ### Tests
 * [[Toolkit Test App | toolkit-test-app]]
