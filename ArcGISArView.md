@@ -4,7 +4,7 @@
 
 The Augmented Reality (AR) toolkit component allows quick and easy integration of AR into your application for a wide variety of scenarios.  The toolkit recognizes the following common patterns for AR: 
 
-* **Flyover**: Flyover AR allows you to explore a scene using your device as a window into the virtual world. A typical flyover AR scenario will start with the scene’s virtual camera positioned over an area of interest. You can walk around and reorient the device to focus on specific content in the scene. 
+* **Flyover**: Flyover AR allows you to explore a scene using your device as a window into the virtual world. A typical flyover AR scenario will start with the scene’s virtual camera positioned over an area of interest. You can walk around and reorient the device to focus on specific content in the scene.  A working [flyover](https://github.com/Esri/arcgis-runtime-samples-android/tree/master/java/explore-scene-in-flyover-ar) app is also available.
 * **Tabletop**: Scene content is anchored to a physical surface, as if it were a 3D-printed model.  Take a look at our [tabletop](https://github.com/Esri/arcgis-runtime-samples-android/tree/master/java/display-scene-in-tabletop-ar) sample.
 * **Real-scale**: Scene content is rendered exactly where it would be in the physical world. A camera feed is shown and GIS content is rendered on top of that feed. This is used in scenarios ranging from viewing hidden infrastructure to displaying waypoints for navigation.
 
