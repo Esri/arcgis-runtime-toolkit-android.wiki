@@ -1,15 +1,7 @@
 # ArcGIS Android Toolkit
-Welcome to the arcgis-runtime-toolkit-android wiki!
+Welcome to the arcgis-runtime-toolkit-android wiki!  This wiki contains guides on how to use our toolkit which adds useful components to apps written using the ArcGIS Runtime SDK for Android.
 
-
-## Process
-- [Setup Instructions](setup-instructions)
-
-**Coming Soon**
-- Developer instructions
-- Contributor code style
-- Branches
-- Version and tags
+Please refer to the [Setup Instructions](setup-instructions)
 
 ## Components
 - [ArcGISArView](ArcGISArView)
