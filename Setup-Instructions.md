@@ -7,6 +7,12 @@ To use the ArcGIS Runtime Toolkit for Android, first you need an app that uses t
 1. Install the ArcGIS Runtime SDK for Android by following the instructions to [Install the SDK](https://developers.arcgis.com/android/latest/guide/install-and-set-up.htm).
 2. Create an app that uses the ArcGIS Runtime SDK. For example you could follow the instructions to [Develop your first map app with Java](https://developers.arcgis.com/android/latest/guide/develop-your-first-map-app.htm) or [Develop your first map app with Kotlin](https://developers.arcgis.com/android/latest/guide/develop-your-first-map-app-with-kotlin.htm).
 
+## Using the toolkit
+
+You can add toolkit components which compliment the functionality of the ArcGIS Runtime SDK for Android into your own applications.  For example the toolkit allows you to add components such as scale bars, north arrows, or augmented reality controls.
+
+The toolkit components are available as a library (.aar) in Bintray, or you can use the the source code for the toolkit directly from this repository.  Read the [setup](https://github.com/Esri/arcgis-runtime-toolkit-android/wiki/setup-instructions) instructions for using the compiled library.
+
 ## Download the toolkit
 
 To download the Toolkit, you should fork the repo and then create a local copy, or clone, of it:
