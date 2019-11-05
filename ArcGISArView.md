@@ -9,7 +9,7 @@ The Augmented Reality (AR) toolkit component allows quick and easy integration o
 
 ![Display scene in tabletop AR App](https://github.com/Esri/arcgis-runtime-samples-android/blob/master/java/display-scene-in-tabletop-ar/display-scene-in-tabletop-ar.png)
 
-* **Real-scale**: Scene content is rendered exactly where it would be in the physical world. A camera feed is shown and GIS content is rendered on top of that feed. This is used in scenarios ranging from viewing hidden infrastructure to displaying waypoints for navigation.  Look at our example [navigation](https://github.com/Esri/arcgis-runtime-samples-android/tree/master/java/navigate-in-ar) app.
+* **World-scale**: Scene content is rendered exactly where it would be in the physical world. A camera feed is shown and GIS content is rendered on top of that feed. This is used in scenarios ranging from viewing hidden infrastructure to displaying waypoints for navigation.  Look at our example [navigation](https://github.com/Esri/arcgis-runtime-samples-android/tree/master/java/navigate-in-ar) app.
 
 The AR toolkit component is comprised of one class: `ArcGISARView`.  This is a subclass of `FrameLayout` that contains the functionality needed to display an AR experience in your application.  It uses `ARCore`, Google's augmented reality framework to display the live camera feed and handle real world tracking and synchronization with the Runtime SDK's `SceneView`.  The `ArcGISARView` is responsible for starting and managing an `ARCore` session.  It uses a user-provided `LocationDataSource` for getting an initial GPS location and when continuous GPS tracking is required.
 
